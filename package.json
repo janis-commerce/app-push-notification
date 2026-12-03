@@ -7,7 +7,6 @@
   "scripts": {
     "test": "jest --forceExit",
     "lint": "eslint .",
-    "build-docs": "jsdoc2md --template template-readme.hbs --files lib/NotificationProvider/index.js lib/NotificationContext.js > README.md",
     "test:coverage": "jest --collectCoverage --forceExit",
     "validate:code": "npm run lint -- --fix  && jest --collectCoverage --forceExit"
   },
@@ -74,8 +73,6 @@
     "eslint-plugin-react-hooks": "^4.2.0",
     "husky": "^4.3.8",
     "jest": "^28.0.0",
-    "jsdoc-babel": "^0.5.0",
-    "jsdoc-to-markdown": "^8.0.0",
     "lint-staged": "^10.5.4",
     "metro-react-native-babel-preset": "^0.66.2",
     "nock": "^13.0.11",
